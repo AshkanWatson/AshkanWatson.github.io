@@ -82,10 +82,14 @@ document.addEventListener('DOMContentLoaded', () => {
         return searchIndex.filter(item => {
             const titleMatch = item.title.toLowerCase().includes(query);
             const descriptionMatch = item.description.toLowerCase().includes(query);
+            const contentMatch = item.content && item.content.toLowerCase().includes(query);
             const tagMatch = item.tags.some(tag =>
                 tag.toLowerCase().includes(query)
             );
-            return titleMatch || descriptionMatch || tagMatch;
+            const keywordMatch = item.keywords && item.keywords.some(keyword =>
+                keyword.toLowerCase().includes(query)
+            );
+            return titleMatch || descriptionMatch || contentMatch || tagMatch || keywordMatch;
         });
     }
 
@@ -95,13 +99,18 @@ document.addEventListener('DOMContentLoaded', () => {
             return;
         }
 
-        searchResults.innerHTML = results.map(result => `
-            <a href="${result.url}" class="search-result">
-                <span class="search-result-title">${result.title}</span>
-                <span class="search-result-content">${result.description}</span>
-                <span class="search-result-url">${result.url}</span>
-            </a>
-        `).join('');
+        searchResults.innerHTML = results.map(result => {
+            const contentSnippet = result.content
+                ? `<span class="search-result-content">${result.content.substring(0, 120)}${result.content.length > 120 ? '...' : ''}</span>`
+                : `<span class="search-result-content">${result.description}</span>`;
+            return `
+                <a href="${result.url}" class="search-result">
+                    <span class="search-result-title">${result.title}</span>
+                    ${contentSnippet}
+                    <span class="search-result-url">${result.url}</span>
+                </a>
+            `;
+        }).join('');
     }
 
     function handleSearch() {
@@ -428,16 +437,34 @@ class SearchSystem {
     performSearch(query) {
         return this.searchIndex.filter(item => {
             const titleMatch = item.title.toLowerCase().includes(query);
-            const contentMatch = item.content.toLowerCase().includes(query);
-            const keywordMatch = item.keywords.some(keyword =>
+            const descriptionMatch = item.description.toLowerCase().includes(query);
+            const contentMatch = item.content && item.content.toLowerCase().includes(query);
+            const keywordMatch = item.keywords && item.keywords.some(keyword =>
                 keyword.toLowerCase().includes(query)
             );
-            return titleMatch || contentMatch || keywordMatch;
+            return titleMatch || descriptionMatch || contentMatch || keywordMatch;
         });
     }
 
     displayResults(results) {
         if (!results.length) {
+            this.searchResults.innerHTML = '<div class="no-results">No results found</div>';
+            return;
+        }
+
+        this.searchResults.innerHTML = results.map(result => {
+            const contentSnippet = result.content
+                ? `<span class="search-result-content">${result.content.substring(0, 120)}${result.content.length > 120 ? '...' : ''}</span>`
+                : `<span class="search-result-content">${result.description}</span>`;
+            return `
+                <a href="${result.url}" class="search-result">
+                    <span class="search-result-title">${result.title}</span>
+                    ${contentSnippet}
+                    <span class="search-result-url">${result.url}</span>
+                </a>
+            `;
+        }).join('');
+    }
             this.searchResults.innerHTML = '<div class="no-results">No results found</div>';
             return;
         }
