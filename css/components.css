@@ -988,6 +988,11 @@ h2 {
     margin: 0;
 }
 
+.highlight {
+    color: #3eb489;
+    font-weight: 600;
+}
+
 /* Dark theme specific styles */
 @media (prefers-color-scheme: dark) {
     .about-content p {
