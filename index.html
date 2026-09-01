@@ -325,15 +325,9 @@
                 <h3 class="section-title">About</h3>
             </div>
             <div class="about-content">
-                <p>Hi, I'm Ashkan Watson.</p>
-
-                <p>I'm a programmer and software engineer currently working on my skills to become a full stack
-                    developer with 2 years of experience in Python, Linux, Kernel and also IT.</p>
-
-                <p>I recently worked on "Chandome?" where I learned more about Dart and developed my skills on Flutter.
-                </p>
-
-                <p>I'm passionate about FastAPI and always looking for new challenges!</p>
+                <p>Motivated Full-Stack Developer with strong problem-solving skills and hands-on experience building mobile applications, web applications, and desktop automation tools. Skilled in <span class="highlight">Flutter</span> development, with experience using modern state management techniques and UI/UX design principles. Proficient in <span class="highlight">Python</span> scripting for automation, file handling, and GUI application development using <span class="highlight">Tkinter</span>.</p>
+                <p>Experienced in developing web applications and backend systems using <span class="highlight">Django</span>, <span class="highlight">React</span>, <span class="highlight">Next.js</span>, and <span class="highlight">PostgreSQL</span>, with a focus on creating practical, scalable, and maintainable solutions. Also experienced in working with <span class="highlight">WPF</span> as part of <span class="highlight">ASP.NET</span> projects, with a solid understanding of <span class="highlight">C#</span> syntax and the fundamentals required to develop and maintain WPF applications.</p>
+                <p>Passionate about clean code, continuous learning, and solving real-world problems through technology. Comfortable working both independently and collaboratively within a team environment.</p>
             </div>
         </section>
 
@@ -628,10 +622,14 @@
                 return searchIndex.filter(item => {
                     const titleMatch = item.title.toLowerCase().includes(query);
                     const descriptionMatch = item.description.toLowerCase().includes(query);
+                    const contentMatch = item.content && item.content.toLowerCase().includes(query);
                     const tagMatch = item.tags.some(tag =>
                         tag.toLowerCase().includes(query)
                     );
-                    return titleMatch || descriptionMatch || tagMatch;
+                    const keywordMatch = item.keywords && item.keywords.some(keyword =>
+                        keyword.toLowerCase().includes(query)
+                    );
+                    return titleMatch || descriptionMatch || contentMatch || tagMatch || keywordMatch;
                 });
             }
 
@@ -641,13 +639,18 @@
                     return;
                 }
 
-                searchResults.innerHTML = results.map(result => `
-            <a href="${result.url}" class="search-result">
-                <span class="search-result-title">${result.title}</span>
-                <span class="search-result-content">${result.description}</span>
-                <span class="search-result-url">${result.url}</span>
-            </a>
-        `).join('');
+                searchResults.innerHTML = results.map(result => {
+                    const contentSnippet = result.content
+                        ? `<span class="search-result-content">${result.content.substring(0, 120)}${result.content.length > 120 ? '...' : ''}</span>`
+                        : `<span class="search-result-content">${result.description}</span>`;
+                    return `
+                        <a href="${result.url}" class="search-result">
+                            <span class="search-result-title">${result.title}</span>
+                            ${contentSnippet}
+                            <span class="search-result-url">${result.url}</span>
+                        </a>
+                    `;
+                }).join('');
             }
 
             function handleSearch() {
