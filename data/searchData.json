@@ -77,6 +77,19 @@
                 "h2": ["Store"],
                 "h3": []
             }
+        },
+        {
+            "title": "Resume",
+            "url": "./resume/index.html",
+            "description": "Ashkan Yadollahi - Full-Stack Developer & IT Professional. View his resume including skills, projects, experience, and education.",
+            "keywords": "ashkan resume, ashkan yadollahi resume, flutter developer resume, full-stack developer, IT professional, python developer, django developer",
+            "tags": ["resume", "cv", "experience", "skills", "flutter", "developer"],
+            "type": "page",
+            "headings": {
+                "h1": ["Ashkan Yadollahi"],
+                "h2": ["About Me", "Skills", "Projects", "Experience", "Education"],
+                "h3": ["Chandome?! Project", "EEFA Post Production Studio", "Corci", "Freelance", "DocByte", "Payam"]
+            }
         }
     ],
     "projects": [
@@ -87,7 +100,7 @@
             "keywords": "chandome app, calendar app, ios app, mobile app development, scheduling app, ashkan watson project",
             "tags": ["project", "mobile app", "ios", "calendar", "chandome"],
             "type": "project",
-            "content": "Alpha.com approached me as a product designer to redesign their e-commerce website and translate it into a fully mobile experience. The primary goals were to create a seamless and intuitive mobile shopping experience, optimize the design for mobile devices, and increase mobile conversions and user engagement."
+            "content": "Alpha.com approached me as a product designer to redesign their e-commerce website and translate it into a fully mobile experience."
         },
         {
             "title": "Clippy App",
@@ -184,6 +197,190 @@
             "tags": ["contact", "email", "message", "get in touch"],
             "type": "contact",
             "email": "ashkanwatson@gmail.com"
+        }
+    ],
+    "items": [
+        {
+            "title": "Home",
+            "url": "./index.html",
+            "description": "Ashkan Watson | Software Engineer & Developer – Explore his portfolio, including projects like 'Chandome?' and blog articles on web design trends.",
+            "keywords": "ashkan portfolio, ashkan watson, ashkan yadollahi, ashkanwatson, ashkan project, ashkan software engineer, Chandome App, Chandome, Clippy, Clippy App, Residam, Residam App, ashkan blog",
+            "tags": ["home", "main", "welcome", "portfolio", "software engineer", "developer"],
+            "type": "page"
+        },
+        {
+            "title": "About",
+            "url": "./about.html",
+            "description": "Learn more about Ashkan Watson, his background, experience, and education in software engineering and design.",
+            "keywords": "ashkan watson about, software engineer background, design experience, education, professional history",
+            "tags": ["about", "bio", "background", "profile", "experience", "education"],
+            "type": "page"
+        },
+        {
+            "title": "Resume",
+            "url": "./resume/index.html",
+            "description": "Ashkan Yadollahi - Full-Stack Developer & IT Professional. View his resume including skills, projects, experience, and education.",
+            "keywords": "ashkan resume, ashkan yadollahi resume, flutter developer resume, full-stack developer, IT professional, python developer, django developer",
+            "tags": ["resume", "cv", "experience", "skills", "flutter", "developer"],
+            "type": "page"
+        },
+        {
+            "title": "About Me - Ashkan Yadollahi",
+            "url": "./resume/index.html",
+            "description": "Motivated Full-Stack Developer with strong problem-solving skills and hands-on experience building mobile applications, web applications, and desktop automation tools. Skilled in Flutter development, Python scripting, Django, React, Next.js, PostgreSQL, WPF, and C#.",
+            "keywords": "ashkan yadollahi about me, full-stack developer, flutter developer, python, django, react, next.js, postgresql, wpf, c#, automation",
+            "tags": ["about", "developer", "full-stack", "flutter", "python", "django"],
+            "type": "resume",
+            "content": "Motivated Full-Stack Developer with strong problem-solving skills and hands-on experience building mobile applications, web applications, and desktop automation tools. Skilled in Flutter development, with experience using modern state management techniques and UI/UX design principles. Proficient in Python scripting for automation, file handling, and GUI application development using Tkinter. Experienced in developing web applications and backend systems using Django, React, Next.js, and PostgreSQL, with a focus on creating practical, scalable, and maintainable solutions. Also experienced in working with WPF as part of ASP.NET projects, with a solid understanding of C# syntax and the fundamentals required to develop and maintain WPF applications. Passionate about clean code, continuous learning, and solving real-world problems through technology. Comfortable working both independently and collaboratively within a team environment."
+        },
+        {
+            "title": "Skills - Ashkan Yadollahi",
+            "url": "./resume/index.html#skills-section",
+            "description": "Technical skills including Flutter, Dart, Python, Linux, Django, React, Next.js, PostgreSQL, Docker, WPF. Soft skills include teamwork, communication, responsibility, and time management. Tools include Git, GitHub, VS Code, Android Studio, Claude, AI Agents, MCP.",
+            "keywords": "ashkan skills, flutter dart python linux django react next.js postgresql docker wpf, technical skills, soft skills, tools",
+            "tags": ["skills", "technical", "flutter", "dart", "python", "django", "react", "next.js", "postgresql", "docker", "wpf"],
+            "type": "resume",
+            "content": "Technical Skills: Flutter, Dart, Python, Linux, Django, React, Next.js, PostgreSQL, Docker, WPF. Soft Skills: Teamwork & Communication, Responsibility & Time Management. Tools & Technologies: Git & GitHub, Linux / Bash, SQL Basics, REST APIs, JSON / XML, Docker, VS Code, Android Studio, Claude & Claude Code, AI Agents & Agent Workflows, MCP (Model Context Protocol)."
+        },
+        {
+            "title": "EEFA Post Production Studio",
+            "url": "./resume/index.html#experience-section",
+            "description": "IT Expert, Network System Administrator, Flutter Developer at EEFA Post Production Studio from November 2022 to Present.",
+            "keywords": "EEFA Post Production Studio, IT expert, network system administrator, flutter developer, experience",
+            "tags": ["experience", "work", "EEFA", "flutter", "IT"],
+            "type": "resume",
+            "content": "Support studio IT operations, maintain network infrastructure, and contribute to Flutter-based product work in a collaborative environment. Provide system administration and Linux support to keep the team connected, efficient, and ready to adopt new tools and workflows. Work across technical support, operational reliability, and app development to improve day-to-day productivity."
+        },
+        {
+            "title": "Corci",
+            "url": "./resume/index.html#experience-section",
+            "description": "Flutter Intern at Corci from November 2025 to December 2025.",
+            "keywords": "Corci, flutter intern, experience, internship",
+            "tags": ["experience", "work", "Corci", "flutter"],
+            "type": "resume",
+            "content": "Built Flutter interfaces with widgets, forms, validation, theming, and responsive design patterns. Practiced object-oriented design, navigation, state management, and dependency injection as part of application development work. Worked with local data handling, asset management, and clean UI implementation."
+        },
+        {
+            "title": "Freelance",
+            "url": "./resume/index.html#experience-section",
+            "description": "Freelance Full-Stack Developer from December 2025 to Present, developing web applications and desktop applications.",
+            "keywords": "freelance, full-stack developer, web application, react, next.js, django, wpf, c#, wordpress",
+            "tags": ["experience", "work", "freelance", "full-stack"],
+            "type": "resume",
+            "content": "Developed web applications using React, Next.js, Django, and PostgreSQL for client-facing solutions. Built desktop applications using WPF and C# in the .NET ecosystem to address practical business requirements. Created and customized WordPress websites based on project-specific needs and branding requirements. Worked independently with clients to deliver projects from planning through implementation and support."
+        },
+        {
+            "title": "DocByte",
+            "url": "./resume/index.html#experience-section",
+            "description": "Founder and Full-Stack Developer at DocByte from December 2025 to Present.",
+            "keywords": "DocByte, founder, full-stack developer, experience",
+            "tags": ["experience", "work", "DocByte", "founder"],
+            "type": "resume",
+            "content": "Founded DocByte and built a development-focused structure for client work and product execution. Developed web applications with React, Next.js, Django, and PostgreSQL to support business goals. Worked with the team to plan, build, and deliver software solutions aligned to client requirements."
+        },
+        {
+            "title": "Chandome?! Project",
+            "url": "./resume/index.html#projects-section",
+            "description": "A mobile app project designed to explore Flutter patterns, user-centric design, and practical product iteration.",
+            "keywords": "chandome project, flutter app, mobile app, portfolio project",
+            "tags": ["project", "flutter", "mobile", "chandome"],
+            "type": "resume"
+        },
+        {
+            "title": "Work",
+            "url": "./work.html",
+            "description": "Explore Ashkan Watson's projects and work experience, including Chandome App, Clippy App, and Residam App.",
+            "keywords": "ashkan watson work, portfolio projects, chandome app, clippy app, residam app, software projects, mobile app development, web development",
+            "tags": ["work", "projects", "portfolio", "experience", "chandome", "clippy", "residam"],
+            "type": "page"
+        },
+        {
+            "title": "Blog",
+            "url": "./blog.html",
+            "description": "Read Ashkan Watson's latest articles and thoughts on software development, including topics like AI in Software Development, Git Commands, and Personal Finance Tracker App.",
+            "keywords": "ashkan watson blog, software development articles, AI in software development, git commands, personal finance tracker, flutter development",
+            "tags": ["blog", "articles", "writing", "thoughts", "software development", "AI", "git", "flutter"],
+            "type": "page"
+        },
+        {
+            "title": "Chandome App",
+            "url": "./work.html?project=chandome-app",
+            "description": "Calendar app for iOS platform with intuitive interface and powerful scheduling features.",
+            "keywords": "chandome app, calendar app, ios app, mobile app development, scheduling app, ashkan watson project",
+            "tags": ["project", "mobile app", "ios", "calendar", "chandome"],
+            "type": "project"
+        },
+        {
+            "title": "Clippy App",
+            "url": "./work.html?project=clippy-app",
+            "description": "AI-powered clipboard manager that enhances productivity and streamlines workflow.",
+            "keywords": "clippy app, clipboard manager, ai tool, productivity app, workflow enhancement, ashkan watson project",
+            "tags": ["project", "AI", "tool", "productivity", "clipboard"],
+            "type": "project"
+        },
+        {
+            "title": "Residam App",
+            "url": "./work.html?project=residam-app",
+            "description": "Real estate platform development for Residam company with comprehensive property management features.",
+            "keywords": "residam app, real estate platform, property management, company app, ashkan watson project",
+            "tags": ["project", "real estate", "platform", "web", "company"],
+            "type": "project"
+        },
+        {
+            "title": "AI in Software Development",
+            "url": "./blog.html?post=ai-in-softwaredevelopment",
+            "description": "The Rise of AI in Software Development: How It's Changing the Industry",
+            "keywords": "AI in software development, artificial intelligence, software industry, development trends, coding assistance, machine learning",
+            "tags": ["blog", "AI", "software development", "technology", "industry trends"],
+            "type": "blog"
+        },
+        {
+            "title": "Essential Git Commands",
+            "url": "./blog.html?post=git-commands",
+            "description": "The Essential Git Commands Every Developer Needs to Know",
+            "keywords": "git commands, version control, developer tools, software development, git basics, repository management",
+            "tags": ["blog", "git", "version control", "development", "commands", "tutorial"],
+            "type": "blog"
+        },
+        {
+            "title": "Personal Finance Tracker App",
+            "url": "./blog.html?post=personal-finance-tracker",
+            "description": "Building a Personal Finance Tracker App Using Flutter",
+            "keywords": "flutter app, personal finance, finance tracker, mobile development, cross-platform, dart programming",
+            "tags": ["blog", "flutter", "finance", "mobile app", "development", "tutorial"],
+            "type": "blog"
+        },
+        {
+            "title": "Buy Me Coffee",
+            "url": "./store.html?product=buy-me-coffee",
+            "description": "Support my work by buying me a coffee. Your support helps me create more content and tools.",
+            "keywords": "buy me coffee, support, donation, ashkan watson, creator support",
+            "tags": ["support", "donation", "coffee", "creator"],
+            "type": "store"
+        },
+        {
+            "title": "Notion Templates",
+            "url": "./store.html?product=notion-template",
+            "description": "Professional Notion templates for productivity, project management, and personal organization.",
+            "keywords": "notion templates, productivity tools, project management, organization, digital workspace, ashkan watson templates",
+            "tags": ["notion", "template", "productivity", "organization", "digital tools"],
+            "type": "store"
+        },
+        {
+            "title": "Watson Store",
+            "url": "./store.html?product=watson-store",
+            "description": "Browse all my digital products including templates, tools, and resources for developers and designers.",
+            "keywords": "watson store, digital products, developer tools, design resources, templates, ashkan watson",
+            "tags": ["store", "products", "digital", "templates", "resources", "tools"],
+            "type": "store"
+        },
+        {
+            "title": "Email Contact",
+            "url": "mailto:ashkanwatson@gmail.com",
+            "description": "Contact Ashkan Watson via email at ashkanwatson@gmail.com",
+            "keywords": "email, contact, ashkan watson email, get in touch, message, contact me, ashkanwatson@gmail.com",
+            "tags": ["contact", "email", "message", "get in touch"],
+            "type": "contact"
         }
     ]
 }
