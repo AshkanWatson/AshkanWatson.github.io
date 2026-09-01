@@ -240,35 +240,50 @@
         </div>
 
         <div class="about-content">
-            <p>Hello, I'm Ashkan Watson, a developer based in Tehran, currently serving as the
-                Programmer and IT specialist at Eefa Company. I'm passionate about leveraging
-                technology to solve real-world challenges and create meaningful digital experiences
-                that improve people's lives.</p>
-
-            <p>With a strong foundation in Python, Linux, Networking, and IT systems, I've built a
-                career focused on problem-solving and continuous learning. I take pride in crafting
-                reliable, efficient, and scalable solutions, always keeping the user’s needs at the heart
-                of my work.</p>
-
-            <p>I'm currently expanding my expertise into Dart and Flutter, driven by a desire to stay
-                ahead in a rapidly evolving tech landscape. I believe in lifelong learning and am
-                constantly exploring new tools and frameworks to enhance my skill set.
-            </p>
-
-            <p>Outside of work, I enjoy diving into new technologies, contributing to open-source
-                projects, and staying connected with the developer community. I'm proud to be part
-                of the team at Eefa and excited about the innovative work we're doing together. I'm
-                committed to pushing the boundaries of what's possible in software development
-                and delivering solutions that truly make a difference.</p>
+            <p>Motivated Full-Stack Developer with strong problem-solving skills and hands-on experience building mobile applications, web applications, and desktop automation tools. Skilled in <span class="highlight">Flutter</span> development, with experience using modern state management techniques and UI/UX design principles. Proficient in <span class="highlight">Python</span> scripting for automation, file handling, and GUI application development using <span class="highlight">Tkinter</span>.</p>
+            <p>Experienced in developing web applications and backend systems using <span class="highlight">Django</span>, <span class="highlight">React</span>, <span class="highlight">Next.js</span>, and <span class="highlight">PostgreSQL</span>, with a focus on creating practical, scalable, and maintainable solutions. Also experienced in working with <span class="highlight">WPF</span> as part of <span class="highlight">ASP.NET</span> projects, with a solid understanding of <span class="highlight">C#</span> syntax and the fundamentals required to develop and maintain WPF applications.</p>
+            <p>Passionate about clean code, continuous learning, and solving real-world problems through technology. Comfortable working both independently and collaboratively within a team environment.</p>
         </div>
 
         <div id="experience" class="experience-section">
             <h2 class="section-subtitle">Experience</h2>
 
             <div class="timeline-item">
-                <div class="timeline-date">2022 — Now</div>
+                <div class="timeline-date">November 2022 - Present</div>
                 <div class="timeline-content">
-                    <h3>Programmer and IT Specialist at Eefa</h3>
+                    <h3>IT Expert &middot; Network System Administrator &middot; Flutter Developer at EEFA Post Production Studio</h3>
+                    <p>Support studio IT operations, maintain network infrastructure, and contribute to Flutter-based product work in a collaborative environment.</p>
+                    <p>Provide system administration and Linux support to keep the team connected, efficient, and ready to adopt new tools and workflows.</p>
+                    <p>Work across technical support, operational reliability, and app development to improve day-to-day productivity.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-date">November 2025 - December 2025</div>
+                <div class="timeline-content">
+                    <h3>Flutter Intern at Corci</h3>
+                    <p>Built Flutter interfaces with widgets, forms, validation, theming, and responsive design patterns.</p>
+                    <p>Practiced object-oriented design, navigation, state management, and dependency injection as part of application development work.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-date">December 2025 - Present</div>
+                <div class="timeline-content">
+                    <h3>Freelance Full-Stack Developer</h3>
+                    <p>Developed web applications using React, Next.js, Django, and PostgreSQL for client-facing solutions.</p>
+                    <p>Built desktop applications using WPF and C# in the .NET ecosystem to address practical business requirements.</p>
+                    <p>Created and customized WordPress websites based on project-specific needs and branding requirements.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-date">December 2025 - Present</div>
+                <div class="timeline-content">
+                    <h3>Founder, Full-Stack Developer at DocByte</h3>
+                    <p>Founded DocByte and built a development-focused structure for client work and product execution.</p>
+                    <p>Developed web applications with React, Next.js, Django, and PostgreSQL to support business goals.</p>
+                    <p>Worked with the team to plan, build, and deliver software solutions aligned to client requirements.</p>
                 </div>
             </div>
         </div>
@@ -402,10 +417,14 @@
                 return searchIndex.filter(item => {
                     const titleMatch = item.title.toLowerCase().includes(query);
                     const descriptionMatch = item.description.toLowerCase().includes(query);
+                    const contentMatch = item.content && item.content.toLowerCase().includes(query);
                     const tagMatch = item.tags.some(tag =>
                         tag.toLowerCase().includes(query)
                     );
-                    return titleMatch || descriptionMatch || tagMatch;
+                    const keywordMatch = item.keywords && item.keywords.some(keyword =>
+                        keyword.toLowerCase().includes(query)
+                    );
+                    return titleMatch || descriptionMatch || contentMatch || tagMatch || keywordMatch;
                 });
             }
 
@@ -415,13 +434,18 @@
                     return;
                 }
 
-                searchResults.innerHTML = results.map(result => `
-                    <a href="${result.url}" class="search-result">
-                        <span class="search-result-title">${result.title}</span>
-                        <span class="search-result-content">${result.description}</span>
-                        <span class="search-result-url">${result.url}</span>
-                    </a>
-                `).join('');
+                searchResults.innerHTML = results.map(result => {
+                    const contentSnippet = result.content
+                        ? `<span class="search-result-content">${result.content.substring(0, 120)}${result.content.length > 120 ? '...' : ''}</span>`
+                        : `<span class="search-result-content">${result.description}</span>`;
+                    return `
+                        <a href="${result.url}" class="search-result">
+                            <span class="search-result-title">${result.title}</span>
+                            ${contentSnippet}
+                            <span class="search-result-url">${result.url}</span>
+                        </a>
+                    `;
+                }).join('');
             }
 
             function handleSearch() {
