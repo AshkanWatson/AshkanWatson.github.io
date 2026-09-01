@@ -1,20 +1,15 @@
 /* Font Face Declarations */
-@font-face {
-  font-family: 'B Nazanin';
-  src: url('https://cdn.fontcdn.ir/Font/Persian/Nazanin/Nazanin.ttf') format('truetype');
-  font-weight: normal;
-  font-style: normal;
-  font-display: swap;
-}
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800&display=swap');
 
 /* Base styles */
 :root {
-  --bg-dark: #121212;
-  --bg-darker: #1a1a1a;
+  --bg-dark: #191919;
+  --bg-darker: #212121;
   --highlight: #3eb489;
   --text-white: #ffffff;
   --text-gray-300: #d1d5db;
   --text-gray-400: #9ca3af;
+  --font-fa: 'Vazirmatn', 'Segoe UI', Tahoma, Arial, sans-serif;
 }
 
 * {
@@ -58,7 +53,7 @@ a {
   padding: 1rem;
   position: relative;
   transition: all 0.3s ease;
-  
+
 }
 
 .header.sticky {
@@ -117,7 +112,7 @@ a {
 
 .nav-btn,
 .icon-link {
-  
+
   font-size: 0.875rem;
   transition: color 0.3s ease;
   padding: 0.25rem 0.5rem;
@@ -164,6 +159,17 @@ a {
 
 .mb-8 {
   margin-bottom: 2rem;
+}
+
+.experience-item,
+.project-item {
+  margin-bottom: 2rem;
+}
+
+.experience-item + .experience-item,
+.project-item + .project-item {
+  padding-top: 2rem;
+  border-top: 1px dashed rgba(62, 180, 137, 0.45);
 }
 
 .mb-4 {
@@ -215,6 +221,60 @@ a {
   margin-bottom: 1rem;
   border-bottom: 1px solid var(--highlight);
   padding-bottom: 0.5rem;
+}
+
+.about-content {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.about-content p {
+  color: var(--text-gray-300);
+  margin: 0;
+  line-height: 1.6;
+}
+
+.skills-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.skill-tag {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.45rem 0.8rem;
+  border: 1px solid rgba(62, 180, 137, 0.5);
+  border-radius: 9999px;
+  background-color: rgba(62, 180, 137, 0.08);
+  color: var(--text-gray-300);
+  font-size: 0.875rem;
+  line-height: 1.2;
+}
+
+.skills-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  align-items: flex-start;
+}
+
+.skill-group-heading {
+  flex-basis: 100%;
+  font-size: 0.9rem;
+  color: var(--highlight);
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.skills-divider {
+  flex-basis: 100%;
+  height: 1px;
+  border-top: 1px dashed rgba(62, 180, 137, 0.3);
+  margin: 1rem 0;
 }
 
 .highlight {
@@ -503,29 +563,45 @@ footer {
 .main-content.rtl .flex-between {
   flex-direction: row-reverse;
 }
+
 .main-content.rtl .highlight-marker {
   margin-right: 0;
   margin-left: 0.5rem;
 }
+
 .main-content.rtl .modal-header {
   flex-direction: row-reverse;
 }
+
 .main-content.rtl .commit-header {
   flex-direction: row-reverse;
 }
+
 .main-content.rtl {
   direction: rtl;
   text-align: right;
 }
+
 .main-content[dir="rtl"] {
   direction: rtl;
 }
+
 /* Font adjustments for Persian (main content only) */
-.main-content.rtl, .main-content.rtl h1, .main-content.rtl h2, .main-content.rtl h3, .main-content.rtl p, .main-content.rtl button, .main-content.rtl a, .main-content.rtl span {
-  font-family: "B Nazanin", "Tahoma", "Arial", sans-serif;
+.main-content.rtl,
+.main-content.rtl h1,
+.main-content.rtl h2,
+.main-content.rtl h3,
+.main-content.rtl p,
+.main-content.rtl button,
+.main-content.rtl a,
+.main-content.rtl span {
+  font-family: var(--font-fa);
 }
+
 .main-content.rtl #start-game {
-  font-family: "B Nazanin", "Tahoma", "Arial", sans-serif;
+  font-family: var(--font-fa);
 }
 
-
+.main-content.rtl .skill-tag {
+  font-family: var(--font-fa);
+}
