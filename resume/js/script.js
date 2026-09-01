@@ -7,6 +7,7 @@ const languageBtn = document.getElementById('language-btn');
 const languageText = document.getElementById('language-text');
 const commitsModal = document.getElementById('commits-modal');
 const snakeModal = document.getElementById('snake-modal');
+const languageModal = null;
 const commitsContainer = document.getElementById('commits-container');
 const snakeCanvas = document.getElementById('snake-canvas');
 const startGameBtn = document.getElementById('start-game');
@@ -22,71 +23,376 @@ const translations = {
     en: {
         title: 'Ashkan Yadollahi - Resume',
         name: 'Ashkan Yadollahi',
-        mainTitle: 'Flutter Developer',
-        about: 'About Me',
-        aboutText: 'Hi, my name\'s Ashkan and I\'m a Flutter Developer. I have worked at EEFA Post Production Studio gaining teamwork skills as an IT Expert, Network System Administrator, Flutter Developer and Linux Kernel.',
-        skillsText: 'I am most skilled in:',
-        projects: 'Projects',
-        experience: 'Experience',
-        education: 'Education',
-        commits: '[C] commits',
-        snake: '[S] snake',
-        blog: '[B] blog',
-        language: '[L] language',
-        website: '[W] website',
-        changeLanguage: 'Change Language',
-        jobTitle: 'Network System Administrator, Flutter Developer, Linux Kernel',
-        jobDescription1: 'EEFA Studio Solving 21st century problems by diging holes and making game changing products like the *not a flamethrower*',
-        jobDescription2: 'Every company needs its networks properly administered and The VFX company is no exception. Digging holes is hard and I play my part making sure the whole company stays connected. I enjoy driving the company to try new technologies.',
-        education1: 'Electronic Diploma',
-        // Project section
-        projectTitle: 'Chandome?! Project',
-        projectLink: 'github.com/Chandome',
-        projectDesc1: 'This is probably one of the greatest apps ever created, if you don\'t agree you\'re probably wrong.',
-        projectDesc2: 'I started this project as a way if learning Flutter and it has since grown into a fully fledged app. I have learned many skills through this and been I\'m very proud of having this in my portfolio. If you don\'t have a project as awesome as this I would advise you make one.',
-        // Experience section
-        companyName: 'The EEFA Studio',
-        dateRange: 'November 2022 - Present',
-        // Education section
-        schoolName: 'Payam',
-        educationDate: '2017 - 2020',
+        mainTitle: 'Full-Stack Developer & IT Professional',
+        aboutTitle: 'About Me',
+        aboutText: 'Motivated Full-Stack Developer with strong problem-solving skills and hands-on experience building mobile applications, web applications, and desktop automation tools. Skilled in <span class="highlight">Flutter</span> development, with experience using modern state management techniques and UI/UX design principles. Proficient in <span class="highlight">Python</span> scripting for automation, file handling, and GUI application development using <span class="highlight">Tkinter</span>.\n\nExperienced in developing web applications and backend systems using <span class="highlight">Django</span>, <span class="highlight">React</span>, <span class="highlight">Next.js</span>, and <span class="highlight">PostgreSQL</span>, with a focus on creating practical, scalable, and maintainable solutions. Also experienced in working with <span class="highlight">WPF</span> as part of <span class="highlight">ASP.NET</span> projects, with a solid understanding of <span class="highlight">C#</span> syntax and the fundamentals required to develop and maintain WPF applications.\n\nPassionate about clean code, continuous learning, and solving real-world problems through technology. Comfortable working both independently and collaboratively within a team environment.',
+        skillsTitle: 'Skills',
+        technicalSkills: 'Technical Skills',
+        softSkills: 'Soft Skills',
+        toolsAndTechnologies: 'Tools & Technologies',
+        teamworkCommunication: 'Teamwork & Communication',
+        responsibilityTimeManagement: 'Responsibility & Time Management',
+        gitAndGithub: 'Git & GitHub',
+        linuxBash: 'Linux / Bash',
+        sqlBasics: 'SQL Basics',
+        restApis: 'REST APIs',
+        jsonXml: 'JSON / XML',
+        dockerLabel: 'Docker',
+        vsCode: 'VS Code',
+        androidStudio: 'Android Studio',
+        claudeAndClaudeCode: 'Claude & Claude Code',
+        aiAgentsAndWorkflows: 'AI Agents & Agent Workflows',
+        mcp: 'MCP (Model Context Protocol)',
+        skills: {
+            technical: ['Flutter', 'Dart', 'Python', 'Linux', 'Django', 'React', 'Next.js', 'PostgreSQL', 'Docker', 'WPF'],
+            soft: ['Teamwork & Communication', 'Responsibility & Time Management'],
+            tools: ['Git & GitHub', 'Linux / Bash', 'SQL Basics', 'REST APIs', 'JSON / XML', 'Docker', 'VS Code', 'Android Studio', 'Claude & Claude Code', 'AI Agents & Agent Workflows', 'MCP (Model Context Protocol)']
+        },
+        projectsTitle: 'Projects',
+        projects: [{
+            title: 'Chandome?! Project',
+            link: 'github.com/Chandome',
+            description: [
+                'A mobile app project designed to explore Flutter patterns, user-centric design, and practical product iteration.',
+                'I started this project to learn Flutter, and it evolved into a functional app that reflects hands-on development, continuous learning, and portfolio growth.'
+            ]
+        }],
+        experienceTitle: 'Experience',
+        experiences: [
+            {
+                company: 'EEFA Post Production Studio',
+                date: 'November 2022 - Present',
+                role: 'IT Expert • Network System Administrator • Flutter Developer',
+                description: [
+                    'Support studio IT operations, maintain network infrastructure, and contribute to Flutter-based product work in a collaborative environment.',
+                    'Provide system administration and Linux support to keep the team connected, efficient, and ready to adopt new tools and workflows.',
+                    'Work across technical support, operational reliability, and app development to improve day-to-day productivity.'
+                ]
+            },
+            {
+                company: 'Corci',
+                date: 'November 2025 - December 2025',
+                role: 'Flutter Intern',
+                description: [
+                    'Built Flutter interfaces with widgets, forms, validation, theming, and responsive design patterns.',
+                    'Practiced object-oriented design, navigation, state management, and dependency injection as part of application development work.',
+                    'Worked with local data handling, asset management, and clean UI implementation.'
+                ]
+            },
+            {
+                company: 'Freelance',
+                date: 'December 2025 - Present',
+                role: 'Freelance Full-Stack Developer',
+                description: [
+                    'Developed web applications using React, Next.js, Django, and PostgreSQL for client-facing solutions.',
+                    'Built desktop applications using WPF and C# in the .NET ecosystem to address practical business requirements.',
+                    'Created and customized WordPress websites based on project-specific needs and branding requirements.',
+                    'Worked independently with clients to deliver projects from planning through implementation and support.'
+                ]
+            },
+            {
+                company: 'DocByte',
+                date: 'December 2025 - Present',
+                role: 'Founder, Full-Stack Developer',
+                description: [
+                    'Founded DocByte and built a development-focused structure for client work and product execution.',
+                    'Developed web applications with React, Next.js, Django, and PostgreSQL to support business goals.',
+                    'Worked with the team to plan, build, and deliver software solutions aligned to client requirements.'
+                ]
+            }
+        ],
+        educationTitle: 'Education',
+        education: [{
+            school: 'Payam',
+            date: '2017 - 2020',
+            detail: 'Electronic Diploma'
+        }],
+        commitsNav: '[C] commits',
+        snakeNav: '[S] snake',
+        blogNav: '[B] blog',
+        languageLabel: 'language',
+        websiteFooter: '[w] website',
+        recentCommits: 'Recent Commits',
+        snakeGame: 'Snake Game',
+        gameHint: 'Use arrow keys to control the snake',
+        startGame: 'Start Game',
+        loadingCommits: 'Loading commits...',
     },
     fa: {
         title: 'رزومه - اشکان یداللهی',
         name: 'اشکان یداللهی',
-        mainTitle: 'توسعه‌دهنده فلاتر',
-        about: 'درباره من',
-        aboutText: 'سلام، اسم من اشکان هست و من یک توسعه‌دهنده فلاتر هستم. من در استودیو پست پروداکشن EEFA کار کرده‌ام و مهارت‌های کار تیمی را به عنوان متخصص IT، مدیر سیستم شبکه، توسعه‌دهنده فلاتر و کرنل لینوکس کسب کرده‌ام.',
-        skillsText: 'من بیشترین مهارت را در این زمینه‌ها دارم:',
-        projects: 'پروژه‌ها',
-        experience: 'تجربیات',
-        education: 'تحصیلات',
-        commits: '[C] کامیت‌ها',
-        snake: '[S] بازی مار',
-        blog: '[B] وبلاگ',
-        language: '[L] زبان',
-        website: '[W] وب‌سایت',
-        changeLanguage: 'تغییر زبان',
-        jobTitle: 'مدیر سیستم شبکه، توسعه‌دهنده فلاتر، کرنل لینوکس',
-        jobDescription1: 'استودیو EEFA حل مشکلات قرن ۲۱ با حفر چاله‌ها و ساخت محصولات تغییردهنده بازی مانند *شعله‌افکن نیست*',
-        jobDescription2: 'هر شرکتی نیاز به مدیریت صحیح شبکه دارد و شرکت VFX نیز از این قاعده مستثنی نیست. حفر چاله‌ها سخت است و من نقش خود را در اطمینان از اتصال کل شرکت ایفا می‌کنم. من از هدایت شرکت به سمت فناوری‌های جدید لذت می‌برم.',
-        education1: 'دیپلم الکترونیک',
-        // Project section
-        projectTitle: 'پروژه چندومه؟!',
-        projectLink: 'github.com/Chandome',
-        projectDesc1: 'این احتمالاً یکی از بهترین برنامه‌هایی است که تا به حال ساخته شده است، اگر موافق نیستید احتمالاً اشتباه می‌کنید.',
-        projectDesc2: 'من این پروژه را به عنوان راهی برای یادگیری فلاتر شروع کردم و از آن زمان به یک برنامه کامل تبدیل شده است. من مهارت‌های زیادی از طریق این پروژه یاد گرفته‌ام و بسیار افتخار می‌کنم که این پروژه در نمونه کارهای من است. اگر شما پروژه‌ای به این عالی ندارید، توصیه می‌کنم یکی بسازید.',
-        // Experience section
-        companyName: 'استودیو EEFA',
-        dateRange: 'نوامبر ۲۰۲۲ - تاکنون',
-        // Education section
-        schoolName: 'پیام',
-        educationDate: '۲۰۱۷ - ۲۰۲۰',
+        mainTitle: 'توسعه‌دهنده فول‌استک و متخصص IT',
+        aboutTitle: 'درباره من',
+        aboutText: 'توسعه‌دهنده فول‌استک با انگیزه، با مهارت‌های قوی حل‌مسئله و تجربه عملی در ساخت برنامه‌های موبایلی، برنامه‌های وب، و ابزارهای خودکارسازی دسکتاپ. مهارت در توسعه <span class="highlight">Flutter</span> ، با تجربه در استفاده از تکنیک‌های مدیریت وضعیت نوین و اصول طراحی UI/UX. مهارت در نویسی اسکریپت‌های <span class="highlight">Python</span> برای خودکارسازی، مدیریت فایل، و توسعه برنامه‌های رابط کاربری با استفاده از <span class="highlight">Tkinter</span>.\n\nتجربه در توسعه برنامه‌های وب و سیستم‌های بک‌اند با استفاده از <span class="highlight">Django</span>، <span class="highlight">React</span>، <span class="highlight">Next.js</span>، و <span class="highlight">PostgreSQL</span>، با تمرکز بر ایجاد راه‌حل‌های عملی، مقیاس‌پذیر، و قابل‌نگهداری. همچنین تجربه در کار با <span class="highlight">WPF</span> به‌عنوان بخشی از پروژه‌های <span class="highlight">ASP.NET</span>، با درک محکم از نحو <span class="highlight">C#</span> و مبانی لازم برای توسعه و نگهداری برنامه‌های WPF.\n\nعلاقه‌مند به کد پاک، یادگیری مستمر، و حل‌مسئله‌های واقعی دنیا از طریق فناوری. راحت در کار مستقل و همکاری‌محور در محیط تیمی.',
+        skillsTitle: 'مهارت‌ها',
+        technicalSkills: 'مهارت‌های فنی',
+        softSkills: 'مهارت‌های نرم',
+        toolsAndTechnologies: 'ابزارها و فناوری‌ها',
+        teamworkCommunication: 'کار تیمی و ارتباطات',
+        responsibilityTimeManagement: 'مسئولیت‌پذیری و مدیریت زمان',
+        gitAndGithub: 'Git و GitHub',
+        linuxBash: 'Linux / Bash',
+        sqlBasics: 'اصول SQL',
+        restApis: 'REST APIs',
+        jsonXml: 'JSON / XML',
+        dockerLabel: 'Docker',
+        vsCode: 'VS Code',
+        androidStudio: 'Android Studio',
+        claudeAndClaudeCode: 'Claude و Claude Code',
+        aiAgentsAndWorkflows: 'AI Agents و Agent Workflows',
+        mcp: 'MCP (Model Context Protocol)',
+        skills: {
+            technical: ['Flutter', 'Dart', 'Python', 'Linux', 'Django', 'React', 'Next.js', 'PostgreSQL', 'Docker', 'WPF'],
+            soft: ['کار تیمی و ارتباطات', 'مسئولیت‌پذیری و مدیریت زمان'],
+            tools: ['Git و GitHub', 'Linux / Bash', 'اصول SQL', 'REST APIs', 'JSON / XML', 'Docker', 'VS Code', 'Android Studio', 'Claude و Claude Code', 'AI Agents و Agent Workflows', 'MCP (Model Context Protocol)']
+        },
+        projectsTitle: 'پروژه‌ها',
+        projects: [{
+            title: 'پروژه چندومه؟!',
+            link: 'github.com/Chandome',
+            description: [
+                'یک پروژه موبایلی برای بررسی الگوهای فلاتر، طراحی کاربرمحور و بهبود تدریجی محصول ساخته شد.',
+                'من این پروژه را برای یادگیری فلاتر شروع کردم و با گذر زمان آن را به یک اپلیکیشن کاربردی تبدیل کردم که بازتابی از توسعه عملی، یادگیری مستمر و رشد رزومه است.'
+            ]
+        }],
+        experienceTitle: 'تجربیات',
+        experiences: [
+            {
+                company: 'استودیو EEFA Post Production',
+                date: 'نوامبر ۲۰۲۲ - تاکنون',
+                role: 'متخصص IT • مدیر سیستم شبکه • توسعه‌دهنده فلاتر',
+                description: [
+                    'از عملیات IT استودیو پشتیبانی می‌کنم، زیرساخت شبکه را حفظ می‌کنم و در کارهای مبتنی بر فلاتر در محیطی تیمی مشارکت دارم.',
+                    'مدیریت سیستم و پشتیبانی لینوکس را فراهم می‌کنم تا تیم همیشه متصل، مؤثر و آماده پذیرش ابزارها و روندهای جدید بماند.',
+                    'در حوزه پشتیبانی فنی، قابلیت اطمینان عملیاتی و توسعه اپلیکیشن‌ها کار می‌کنم تا بهره‌وری روزمره بهبود یابد.'
+                ]
+            },
+            {
+                company: 'Corci',
+                date: 'نوامبر ۲۰۲۵ - دسامبر ۲۰۲۵',
+                role: 'کارآموز فلاتر',
+                description: [
+                    'رابط‌های فلاتر را با ویجت‌ها، فرم‌ها، اعتبارسنجی، تم‌ها و الگوهای طراحی پاسخ‌گو توسعه دادم.',
+                    'در طراحی شیء‌گرا، ناوبری، مدیریت وضعیت و تزریق وابستگی به‌عنوان بخشی از کار توسعه اپلیکیشن تمرین کردم.',
+                    'با داده‌های محلی، مدیریت دارایی‌ها و پیاده‌سازی رابط کاربری تمیز کار کردم.'
+                ]
+            },
+            {
+                company: 'فریلنسری',
+                date: 'دسامبر ۲۰۲۵ - تاکنون',
+                role: 'توسعه‌دهنده فول‌استک فریلنسری',
+                description: [
+                    'برنامه‌های وب را با React، Next.js، Django و PostgreSQL برای راه‌حل‌های مشتری‌محور توسعه دادم.',
+                    'اپلیکیشن‌های دسکتاپ را با WPF و C# و در اکوسیستم .NET برای رفع نیازهای عملی کسب‌وکار پیاده‌سازی کردم.',
+                    'وب‌سایت‌های WordPress را بر اساس نیازهای پروژه و الزامات برندینگ ایجاد و شخصی‌سازی کردم.',
+                    'به‌صورت مستقل با مشتریان کار کردم و پروژه‌ها را از برنامه‌ریزی تا اجرا و پشتیبانی تحویل دادم.'
+                ]
+            },
+            {
+                company: 'DocByte',
+                date: 'دسامبر ۲۰۲۵ - تاکنون',
+                role: 'بنیان‌گذار، توسعه‌دهنده فول‌استک',
+                description: [
+                    'DocByte را بنیان گذاشتم و ساختاری توسعه‌محور برای کارهای مشتری و اجرای محصول ایجاد کردم.',
+                    'برنامه‌های وب را با React، Next.js، Django و PostgreSQL برای پشتیبانی از اهداف کسب‌وکار توسعه دادم.',
+                    'با تیم همکاری کردم تا راه‌حل‌های نرم‌افزاری را بر اساس نیازهای مشتری برنامه‌ریزی، بسازیم و تحویل دهیم.'
+                ]
+            }
+        ],
+        educationTitle: 'تحصیلات',
+        education: [{
+            school: 'پیام',
+            date: '۲۰۱۷ - ۲۰۲۰',
+            detail: 'دیپلم الکترونیک'
+        }],
+        commitsNav: '[C] کامیت‌ها',
+        snakeNav: '[S] بازی مار',
+        blogNav: '[B] وبلاگ',
+        languageLabel: 'زبان',
+        websiteFooter: '[w] وب‌سایت',
+        recentCommits: 'کامیت‌های اخیر',
+        snakeGame: 'بازی مار',
+        gameHint: 'از کلیدهای جهت‌دار برای کنترل مار استفاده کنید',
+        startGame: 'شروع بازی',
+        loadingCommits: 'در حال بارگذاری کامیت‌ها...',
     }
 };
 
+function renderSkills() {
+    const skillsList = document.getElementById('skills-list');
+    const t = translations[currentLanguage];
+    if (!skillsList) return;
+    
+    // Get skills from the new structure
+    const skillsData = t.skills;
+    if (!skillsData || typeof skillsData !== 'object' || !skillsData.technical) {
+        // Fallback for backward compatibility
+        const items = Array.isArray(t.skills) ? t.skills : [];
+        skillsList.innerHTML = items.map(skill => `<span class="skill-tag">${skill}</span>`).join('');
+        return;
+    }
+    
+    let html = '';
+    
+    // Technical Skills section
+    html += `<div class="skills-group">`;
+    html += `<div class="skill-group-heading">${t.technicalSkills}</div>`;
+    html += skillsData.technical.map(skill => `<span class="skill-tag">${skill}</span>`).join('');
+    html += `</div>`;
+    
+    // Dashed divider
+    html += `<div class="skills-divider"></div>`;
+    
+    // Soft Skills section
+    html += `<div class="skills-group">`;
+    html += `<div class="skill-group-heading">${t.softSkills}</div>`;
+    html += skillsData.soft.map(skill => `<span class="skill-tag">${skill}</span>`).join('');
+    html += `</div>`;
+    
+    // Dashed divider
+    html += `<div class="skills-divider"></div>`;
+    
+    // Tools & Technologies section
+    html += `<div class="skills-group">`;
+    html += `<div class="skill-group-heading">${t.toolsAndTechnologies}</div>`;
+    html += skillsData.tools.map(skill => `<span class="skill-tag">${skill}</span>`).join('');
+    html += `</div>`;
+    
+    skillsList.innerHTML = html;
+}
+
+function renderProjects() {
+    const container = document.getElementById('projects-container');
+    if (!container) return;
+
+    const items = translations[currentLanguage].projects;
+    container.innerHTML = items.map((project, index) => `
+        <article class="project-item${index === 0 ? ' first-item' : ''}">
+            <h3 class="text-lg mb-2 flex-center">
+                <span class="highlight-marker">*</span>
+                ${project.title}
+            </h3>
+            <p class="text-gray-400 mb-2">
+                <a href="https://${project.link}" class="highlight-link" target="_blank" rel="noreferrer">${project.link}</a>
+            </p>
+            ${project.description.map((paragraph, paragraphIndex) => `
+                <p class="text-gray-300 ${paragraphIndex === 0 ? 'mb-4' : ''}">${paragraph}</p>
+            `).join('')}
+        </article>
+    `).join('');
+}
+
+function renderExperiences() {
+    const container = document.getElementById('experiences-container');
+    if (!container) return;
+
+    const items = translations[currentLanguage].experiences;
+    container.innerHTML = items.map((job) => `
+        <article class="experience-item">
+            <div class="flex-between mb-2">
+                <h3 class="text-lg flex-center align-side">
+                    <span class="highlight-marker">*</span>
+                    ${job.company}
+                </h3>
+                <span class="text-gray-400 text-sm date-side">${job.date}</span>
+            </div>
+            <p class="text-gray-400 mb-4">${job.role}</p>
+            ${job.description.map((paragraph, index) => `
+                <p class="text-gray-300 ${index === job.description.length - 1 ? '' : 'mb-4'}">${paragraph}</p>
+            `).join('')}
+        </article>
+    `).join('');
+}
+
+function renderEducation() {
+    const container = document.getElementById('education-container');
+    if (!container) return;
+
+    const items = translations[currentLanguage].education;
+    container.innerHTML = items.map((entry) => `
+        <div class="mb-8">
+            <div class="flex-between mb-2">
+                <h3 class="text-lg flex-center align-side">
+                    <span class="highlight-marker">*</span>
+                    ${entry.school}
+                </h3>
+                <span class="text-gray-400 text-sm date-side">${entry.date}</span>
+            </div>
+            <p class="text-gray-400 mb-4">${entry.detail}</p>
+        </div>
+    `).join('');
+}
+
+function renderStaticStrings() {
+    const t = translations[currentLanguage];
+    document.title = t.title;
+
+    document.querySelectorAll('[data-i18n]').forEach((element) => {
+        const key = element.dataset.i18n;
+        if (t[key] !== undefined) {
+            // Handle multi-paragraph text (about-text)
+            if (key === 'aboutText' && typeof t[key] === 'string' && t[key].includes('\n')) {
+                element.innerHTML = t[key]
+                    .split('\n')
+                    .map(para => para.trim())
+                    .filter(para => para.length > 0)
+                    .map(para => `<p>${para}</p>`)
+                    .join('');
+            } else {
+                element.textContent = t[key];
+            }
+        }
+    });
+
+    const languageBtn = document.getElementById('language-btn');
+    if (languageBtn) {
+        languageBtn.classList.toggle('active', currentLanguage === 'fa');
+        languageBtn.style.backgroundColor = currentLanguage === 'fa' ? '#3eb489' : '';
+        languageBtn.style.color = currentLanguage === 'fa' ? 'black' : '';
+    }
+
+    const mainContent = document.getElementById('main-content');
+    if (mainContent) {
+        mainContent.classList.toggle('rtl', currentLanguage === 'fa');
+        mainContent.setAttribute('dir', currentLanguage === 'fa' ? 'rtl' : 'ltr');
+    }
+
+    document.querySelectorAll('.align-side').forEach((el) => {
+        el.style.textAlign = currentLanguage === 'fa' ? 'right' : 'left';
+        el.style.justifyContent = 'flex-start';
+    });
+
+    document.querySelectorAll('.date-side').forEach((el) => {
+        if (currentLanguage === 'fa') {
+            el.style.order = '-1';
+            el.style.marginRight = 'auto';
+            el.style.marginLeft = '0';
+            el.style.textAlign = 'left';
+        } else {
+            el.style.order = '';
+            el.style.marginRight = '';
+            el.style.marginLeft = '';
+            el.style.textAlign = '';
+        }
+    });
+}
+
+function updateLanguage() {
+    renderStaticStrings();
+    renderSkills();
+    renderProjects();
+    renderExperiences();
+    renderEducation();
+}
+
 // Event Listeners
 document.addEventListener('DOMContentLoaded', () => {
+    renderSkills();
+    renderProjects();
+    renderExperiences();
+    renderEducation();
+    updateLanguage();
+
     // Keyboard shortcuts
     document.addEventListener('keydown', (e) => {
         // Only handle shortcuts on desktop
@@ -95,7 +401,9 @@ document.addEventListener('DOMContentLoaded', () => {
         if (e.key === 'c') {
             toggleModal(commitsModal);
             snakeModal.style.display = 'none';
-            languageModal.style.display = 'none';
+            if (languageModal) {
+                languageModal.style.display = 'none';
+            }
             if (commitsModal.style.display === 'block') {
                 loadCommits();
             }
@@ -103,23 +411,25 @@ document.addEventListener('DOMContentLoaded', () => {
         if (e.key === 's') {
             toggleModal(snakeModal);
             commitsModal.style.display = 'none';
-            languageModal.style.display = 'none';
+            if (languageModal) {
+                languageModal.style.display = 'none';
+            }
         }
         if (e.key === 'l') {
             toggleLanguage();
         }
         if (e.key === 'b') {
-            // Handle blog navigation
             window.location.href = 'https://ashkanwatson.github.io/blog/?post=ai-in-softwaredevelopment';
         }
         if (e.key === 'w') {
-            // Handle blog navigation
             window.location.href = 'https://ashkanwatson.github.io';
         }
         if (e.key === 'Escape') {
             commitsModal.style.display = 'none';
             snakeModal.style.display = 'none';
-            languageModal.style.display = 'none';
+            if (languageModal) {
+                languageModal.style.display = 'none';
+            }
             if (snakeGame) {
                 snakeGame.pause();
             }
@@ -129,7 +439,6 @@ document.addEventListener('DOMContentLoaded', () => {
     // Scroll event for sticky header
     window.addEventListener('scroll', () => {
         if (window.innerWidth > 768) {
-            // Desktop behavior
             if (window.scrollY > 10) {
                 header.classList.add('sticky');
                 mainContent.classList.add('header-fixed');
@@ -138,7 +447,6 @@ document.addEventListener('DOMContentLoaded', () => {
                 mainContent.classList.remove('header-fixed');
             }
         } else {
-            // Always remove sticky on mobile
             header.classList.remove('sticky');
             mainContent.classList.remove('header-fixed');
         }
@@ -148,15 +456,15 @@ document.addEventListener('DOMContentLoaded', () => {
     const adjustModalForMobile = () => {
         const isMobile = window.innerWidth <= 768;
         const modals = [commitsModal, snakeModal];
-        
+
         modals.forEach(modal => {
             if (isMobile) {
-                modal.style.paddingBottom = '4rem'; // Add space for bottom nav
+                modal.style.paddingBottom = '4rem';
             } else {
                 modal.style.paddingBottom = '0';
             }
         });
-        // Remove sticky class if on mobile
+
         if (isMobile) {
             header.classList.remove('sticky');
             mainContent.classList.remove('header-fixed');
@@ -166,7 +474,6 @@ document.addEventListener('DOMContentLoaded', () => {
     window.addEventListener('resize', adjustModalForMobile);
     adjustModalForMobile();
 
-    // On DOMContentLoaded, ensure sticky is not present on mobile
     if (window.innerWidth <= 768) {
         header.classList.remove('sticky');
         mainContent.classList.remove('header-fixed');
@@ -176,7 +483,9 @@ document.addEventListener('DOMContentLoaded', () => {
     commitsBtn.addEventListener('click', () => {
         toggleModal(commitsModal);
         snakeModal.style.display = 'none';
-        languageModal.style.display = 'none';
+        if (languageModal) {
+            languageModal.style.display = 'none';
+        }
         if (commitsModal.style.display === 'block') {
             loadCommits();
         }
@@ -185,9 +494,11 @@ document.addEventListener('DOMContentLoaded', () => {
     snakeBtn.addEventListener('click', () => {
         toggleModal(snakeModal);
         commitsModal.style.display = 'none';
-        languageModal.style.display = 'none';
+        if (languageModal) {
+            languageModal.style.display = 'none';
+        }
     });
-    
+
     languageBtn.addEventListener('click', () => {
         toggleLanguage();
     });
@@ -201,7 +512,6 @@ document.addEventListener('DOMContentLoaded', () => {
         snakeGame.start();
     });
 
-    // Close buttons
     closeBtns.forEach(btn => {
         btn.addEventListener('click', () => {
             const modal = btn.closest('.modal');
@@ -211,107 +521,14 @@ document.addEventListener('DOMContentLoaded', () => {
             }
         });
     });
-    
-    // Language toggle function
+
     function toggleLanguage() {
         if (currentLanguage === 'en') {
             currentLanguage = 'fa';
-            languageBtn.style.backgroundColor = '#3eb489';
-            languageBtn.style.color = 'black';
         } else {
             currentLanguage = 'en';
-            languageBtn.style.backgroundColor = '';
-            languageBtn.style.color = '';
         }
         updateLanguage();
-    }
-    
-    // Function to update page content based on selected language
-    function updateLanguage() {
-        const t = translations[currentLanguage];
-        // Update document title
-        document.title = t.title;
-        // Update navigation buttons
-        commitsBtn.innerHTML = t.commits;
-        snakeBtn.innerHTML = t.snake;
-        document.querySelector('a[data-shortcut="b"]').innerHTML = t.blog;
-        languageText.textContent = currentLanguage === 'en' ? 'language' : 'زبان';
-        // Update section titles
-        document.querySelectorAll('.section-title').forEach((el, index) => {
-            if (index === 0) el.textContent = t.about;
-            if (index === 1) el.textContent = t.projects;
-            if (index === 2) el.textContent = t.experience;
-            if (index === 3) el.textContent = t.education;
-        });
-        // Update main name
-        const mainName = document.getElementById('main-name');
-        if (mainName) mainName.textContent = t.name;
-        // Update main title (Flutter Developer)
-        const mainTitle = document.getElementById('main-title');
-        if (mainTitle) mainTitle.textContent = t.mainTitle;
-        // About section
-        const aboutText = document.getElementById('about-text');
-        if (aboutText) aboutText.textContent = t.aboutText;
-        const skillsText = document.getElementById('skills-text');
-        if (skillsText) skillsText.innerHTML = `${t.skillsText} <span class="highlight">Python</span> and <span class="highlight">Dart</span>`;
-        // Project section
-        const projectTitle = document.getElementById('project-title');
-        if (projectTitle) projectTitle.innerHTML = `<span class="highlight-marker">*</span> ${t.projectTitle}`;
-        const projectLink = document.getElementById('project-link');
-        if (projectLink) projectLink.textContent = t.projectLink;
-        const projectDesc1 = document.getElementById('project-desc1');
-        if (projectDesc1) projectDesc1.textContent = t.projectDesc1;
-        const projectDesc2 = document.getElementById('project-desc2');
-        if (projectDesc2) projectDesc2.textContent = t.projectDesc2;
-        // Experience section
-        const companyName = document.getElementById('company-name');
-        if (companyName) companyName.innerHTML = `<span class="highlight-marker">*</span> ${t.companyName}`;
-        const jobDate = document.getElementById('job-date');
-        if (jobDate) jobDate.textContent = t.dateRange;
-        const jobTitle = document.getElementById('job-title');
-        if (jobTitle) jobTitle.textContent = t.jobTitle;
-        const jobDesc1 = document.getElementById('job-desc1');
-        if (jobDesc1) jobDesc1.textContent = t.jobDescription1;
-        const jobDesc2 = document.getElementById('job-desc2');
-        if (jobDesc2) jobDesc2.textContent = t.jobDescription2;
-        // Education section
-        const schoolName = document.getElementById('school-name');
-        if (schoolName) schoolName.innerHTML = `<span class="highlight-marker">*</span> ${t.schoolName}`;
-        const educationDate = document.getElementById('education-date');
-        if (educationDate) educationDate.textContent = t.educationDate;
-        const education1 = document.getElementById('education1');
-        if (education1) education1.textContent = t.education1;
-        // Footer
-        const footerWebsite = document.getElementById('footer-website');
-        if (footerWebsite) footerWebsite.textContent = t.website;
-        // Set text direction based on language (only for main-content)
-        const mainContent = document.getElementById('main-content');
-        if (currentLanguage == 'fa') {
-            mainContent.classList.add('rtl');
-            mainContent.setAttribute('dir', 'rtl');
-        } else {
-            mainContent.classList.remove('rtl');
-            mainContent.setAttribute('dir', 'ltr');
-        }
-        // Align .align-side elements right in FA, left in EN
-        document.querySelectorAll('.align-side').forEach(el => {
-            el.style.textAlign = (currentLanguage === 'fa') ? 'right' : 'left';
-            el.style.justifyContent = 'flex-start';
-        });
-        // Align .date-side elements: left in FA, right in EN
-        document.querySelectorAll('.date-side').forEach(el => {
-            if (currentLanguage === 'fa') {
-                el.style.order = '-1';
-                el.style.marginRight = 'auto';
-                el.style.marginLeft = '0';
-                el.style.textAlign = 'left';
-            } else {
-                el.style.order = '';
-                el.style.marginRight = '';
-                el.style.marginLeft = '';
-                el.style.textAlign = '';
-            }
-        });
     }
 });
 
