@@ -1,0 +1,99 @@
+/* Same look as the new website. */
+:root {
+  --page: #191919;
+  --ink: rgb(255 255 255 / 0.9);
+  --label: rgb(255 255 255 / 0.6);
+  --dim: rgb(255 255 255 / 0.5);
+  --line: rgb(255 255 255 / 0.08);
+  --accent: #3eb489;
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; margin: 0; }
+
+body {
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+  background: var(--page);
+  color: var(--ink);
+  font: 15px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  text-align: center;
+}
+
+main { width: 100%; max-width: 440px; }
+a { color: inherit; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+/* Countdown */
+.timer { position: relative; width: 96px; height: 96px; margin: 0 auto 32px; }
+.timer svg { width: 100%; height: 100%; transform: rotate(-90deg); }
+.timer circle { fill: none; stroke: var(--line); stroke-width: 3; }
+.timer .left { stroke: var(--accent); stroke-linecap: round; stroke-dasharray: 100; stroke-dashoffset: 0; transition: stroke-dashoffset 1s linear; }
+.timer span { position: absolute; inset: 0; display: grid; place-items: center; font-size: 28px; font-weight: 600; font-variant-numeric: tabular-nums; }
+
+h1 { font-size: 32px; line-height: 1.2; font-weight: 600; letter-spacing: -0.02em; text-wrap: balance; }
+.lead { margin-top: 12px; font-size: 18px; line-height: 1.4; color: var(--dim); text-wrap: balance; }
+.status { margin-top: 24px; color: var(--label); }
+
+.actions { display: flex; gap: 12px; margin-top: 24px; }
+.button {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 44px;
+  padding: 0 16px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: rgb(255 255 255 / 0.03);
+  color: var(--ink);
+  font: inherit;
+  font-weight: 500;
+  text-decoration: none;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background-color 0.2s, transform 0.2s var(--ease);
+}
+.button:hover { background: rgb(255 255 255 / 0.08); }
+.button:active { transform: scale(0.98); }
+.button.main { border-color: transparent; background: var(--ink); color: var(--page); }
+.button.main:hover { background: #fff; }
+
+/* DuckByte */
+.also { margin: 48px 0 12px; font-size: 14px; color: var(--dim); }
+.card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px 20px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: rgb(255 255 255 / 0.03);
+  text-align: left;
+  text-decoration: none;
+  transition: background-color 0.3s;
+}
+.card:hover { background: rgb(255 255 255 / 0.06); }
+.card strong { display: block; font-weight: 500; }
+.card small { display: block; margin-top: 2px; font-size: 14px; color: var(--dim); }
+.card svg { flex: none; width: 18px; height: 18px; color: var(--label); transition: transform 0.3s var(--ease); }
+.card:hover svg { transform: translateX(3px); }
+
+/* The countdown needs JavaScript; without it the page forwards through <noscript>. */
+html:not(.js) .needs-js, [hidden] { display: none !important; }
+
+@media (prefers-reduced-motion: no-preference) {
+  main { animation: rise 0.6s var(--ease) both; }
+  @keyframes rise { from { opacity: 0; transform: translateY(10px); } }
+}
+@media (prefers-reduced-motion: reduce) {
+  .timer .left, .button, .card, .card svg { transition: none; }
+}
