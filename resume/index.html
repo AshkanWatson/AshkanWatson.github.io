@@ -1,191 +1,37 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="theme-color" content="#1a1a1a">
-    <!-- Title -->
-    <title>Ashkan Watson - Resume</title>
-    <link rel="stylesheet" href="./css/styles.css">
-    <!-- Favicon -->
-    <link rel="icon" type="image/x-icon" href="https://ashkanwatson.github.io/images/favicon.ico">
-    <link rel="apple-touch-icon" type="image/png" sizes="180x180"
-        href="https://ashkanwatson.github.io/images/apple-touch-icon.png">
-    <link rel="icon" type="image/png" sizes="32x32" href="https://ashkanwatson.github.io/images/favicon-32x32.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="https://ashkanwatson.github.io/images/favicon-16x16.png">
-    <link rel="icon" type="image/png" sizes="192x192"
-        href="https://ashkanwatson.github.io/images/android-chrome-192x192.png">
-    <link rel="icon" type="image/png" sizes="512x512"
-        href="https://ashkanwatson.github.io/images/android-chrome-512x512.png">
-    <link rel="manifest" href="https://ashkanwatson.github.io/site.webmanifest">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&display=swap">
-    <link href="https://fonts.googleapis.com/css2?family=Fira+Code&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800&display=swap" rel="stylesheet">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ashkan Watson has moved</title>
+<meta name="description" content="The website of Ashkan Watson has a new address: ashkanwatson.vercel.app">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#191919">
+<link rel="icon" href="/images/favicon-32x32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+<script>document.documentElement.classList.add('js')</script>
+<noscript><meta http-equiv="refresh" content="15; url=https://ashkanwatson.vercel.app/"></noscript>
+<link rel="stylesheet" href="/style.css">
+<script src="/redirect.js" defer></script>
 </head>
-
-<body class="min-h-screen bg-dark text-white font-mono relative">
-    <!-- Grid background -->
-    <div class="grid-background"></div>
-
-    <!-- Header -->
-    <header id="header" class="header">
-        <div class="flex-center">
-            <a href="/" class="logo" aria-label="Home">
-                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
-                    stroke="black" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
-                    class="lucide lucide-terminal h-4 w-4 text-black">
-                    <polyline points="4 17 10 11 4 5"></polyline>
-                    <line x1="12" x2="20" y1="19" y2="19"></line>
-                </svg>
-            </a>
-            <nav class="nav-links">
-                <button id="commits-btn" class="nav-btn" data-shortcut="c" data-i18n="commitsNav">
-                    [C] commits
-                </button>
-                <button id="snake-btn" class="nav-btn" data-shortcut="s" data-i18n="snakeNav">
-                    [S] snake
-                </button>
-                <a href="https://ashkanwatson.github.io/blog/?post=ai-in-softwaredevelopment" class="nav-btn"
-                    data-shortcut="b" data-i18n="blogNav">
-                    [B] blog
-                </a>
-                <button id="language-btn" class="nav-btn" data-shortcut="l">
-                    [L] <span id="language-text" data-i18n="languageLabel">language</span>
-                </button>
-            </nav>
-        </div>
-        <div class="social-links">
-            <a href="https://github.com/AshkanWatson" class="icon-link" aria-label="GitHub Profile">
-                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none"
-                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
-                    class="lucide lucide-github" aria-hidden="true">
-                    <path
-                        d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4">
-                    </path>
-                    <path d="M9 18c-4.51 2-5-2-7-2"></path>
-                </svg>
-            </a>
-            <a href="https://www.linkedin.com/in/ashkanwatson/" class="icon-link" aria-label="LinkedIn Profile">
-                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none"
-                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
-                    class="lucide lucide-linkedin" aria-hidden="true">
-                    <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
-                    <rect width="4" height="12" x="2" y="9"></rect>
-                    <circle cx="4" cy="4" r="2"></circle>
-                </svg>
-            </a>
-            <a href="https://twitter.com/ashkanwatson" class="icon-link" aria-label="Twitter/X Profile">
-                <!-- X Logo -->
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"
-                    aria-hidden="true">
-                    <path
-                        d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231 5.45-6.231Zm-1.161 17.52h1.833L7.084 4.126H5.117L17.083 19.77Z"
-                        fill="currentColor" />
-                </svg>
-            </a>
-            <a href="https://www.instagram.com/AshkanWatson" class="icon-link" aria-label="Instagram Profile">
-                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none"
-                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
-                    class="lucide lucide-instagram" aria-hidden="true">
-                    <rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect>
-                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
-                    <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line>
-                </svg>
-            </a>
-            <a href="https://figma.com/@AshkanWatson" class="icon-link" aria-label="Figma Profile">
-                <!-- Figma Logo -->
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"
-                    aria-hidden="true">
-                    <path d="M5 5.5A3.5 3.5 0 0 1 8.5 2H12v7H8.5A3.5 3.5 0 0 1 5 5.5z" fill="currentColor" />
-                    <path d="M12 2h3.5a3.5 3.5 0 1 1 0 7H12V2z" fill="currentColor" />
-                    <path d="M12 12.5a3.5 3.5 0 1 1 7 0 3.5 3.5 0 0 1-7 0z" fill="currentColor" />
-                    <path d="M5 19.5A3.5 3.5 0 0 1 8.5 16H12v3.5a3.5 3.5 0 1 1-7 0z" fill="currentColor" />
-                    <path d="M5 12.5A3.5 3.5 0 0 1 8.5 9H12v7H8.5A3.5 3.5 0 0 1 5 12.5z" fill="currentColor" />
-                </svg>
-            </a>
-        </div>
-    </header>
-
-    <!-- Main content -->
-    <main id="main-content" class="main-content">
-        <section class="mb-16 pt-8">
-            <h1 class="text-3xl mb-4" id="main-name" data-i18n="name">Ashkan Yadollahi</h1>
-            <p class="text-gray-400 max-w-2xl" id="main-title" data-i18n="mainTitle">Flutter Developer & IT Professional</p>
-        </section>
-
-        <section class="mb-16">
-            <h2 class="section-title" id="about-title" data-i18n="aboutTitle">About Me</h2>
-            <div class="about-content" id="about-text" data-i18n="aboutText">
-                Ashkan Yadollahi is a Flutter developer and IT professional with experience in network systems,
-                technical support, and application development. He contributes across IT operations, system
-                administration, and Flutter product work in a collaborative studio environment.
-            </div>
-        </section>
-
-        <section class="mb-16" id="skills-section">
-            <h2 class="section-title" id="skills-title" data-i18n="skillsTitle">Skills</h2>
-            <div class="skills-list" id="skills-list" aria-live="polite"></div>
-        </section>
-
-        <section class="mb-16" id="projects-section">
-            <h2 class="section-title" id="projects-title" data-i18n="projectsTitle">Projects</h2>
-            <div id="projects-container"></div>
-        </section>
-
-        <section class="mb-16" id="experience-section">
-            <h2 class="section-title" id="experience-title" data-i18n="experienceTitle">Experience</h2>
-            <div id="experiences-container"></div>
-        </section>
-
-        <section class="mb-16" id="education-section">
-            <h2 class="section-title" id="education-title" data-i18n="educationTitle">Education</h2>
-            <div id="education-container"></div>
-        </section>
-
-        <footer class="pb-16 flex gap-8">
-            <a href="https://ashkanwatson.github.io/" class="text-sm hover-highlight" id="footer-website"
-                data-i18n="websiteFooter">
-                [w] website
-            </a>
-        </footer>
-    </main>
-
-    <!-- Modal containers -->
-    <div id="commits-modal" class="modal">
-        <div class="modal-content">
-            <div class="modal-header">
-                <h2 data-i18n="recentCommits">Recent Commits</h2>
-                <button class="close-btn" aria-label="Close modal">&times;</button>
-            </div>
-            <div id="commits-container" class="modal-body">
-                <!-- Commits will be loaded here -->
-                <div class="loading" data-i18n="loadingCommits">Loading commits...</div>
-            </div>
-        </div>
-    </div>
-
-    <div id="snake-modal" class="modal">
-        <div class="modal-content">
-            <div class="modal-header">
-                <h2 data-i18n="snakeGame">Snake Game</h2>
-                <button class="close-btn" aria-label="Close modal">&times;</button>
-            </div>
-            <div class="modal-body">
-                <canvas id="snake-canvas" width="400" height="400"></canvas>
-                <div class="game-controls">
-                    <p data-i18n="gameHint">Use arrow keys to control the snake</p>
-                    <button id="start-game" data-i18n="startGame">Start Game</button>
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <!-- Language modal removed and replaced with direct toggle button -->
-
-    <script src="./js/script.js"></script>
+<body data-target="" data-plain>
+<main>
+  <div id="timer" class="timer needs-js" aria-hidden="true">
+    <svg viewBox="0 0 36 36"><circle cx="18" cy="18" r="16"/><circle id="ring" class="left" cx="18" cy="18" r="16" pathLength="100"/></svg>
+    <span id="seconds">15</span>
+  </div>
+  <h1>My website has moved</h1>
+  <p class="lead">You can now find me at ashkanwatson.vercel.app</p>
+  <p id="status" class="status" role="status">You will be taken there in 15 seconds.</p>
+  <div class="actions">
+    <a id="go" class="button main" href="https://ashkanwatson.vercel.app/">Go now</a>
+    <button id="stop" class="button needs-js" type="button">Stay here</button>
+  </div>
+  <p class="also">You can also visit</p>
+  <a class="card" href="https://dukbyte.com">
+    <span><strong>DuckByte</strong><small>Full-stack web, mobile and embedded development</small></span>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+  </a>
+</main>
 </body>
-
 </html>
