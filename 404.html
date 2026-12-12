@@ -1,145 +1,37 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <!-- Basic Meta Tags -->
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Page not found - Ashkan Watson Portfolio">
-    <meta name="author" content="Ashkan Watson">
-    
-    <!-- Title -->
-    <title>404 - Page Not Found | Ashkan Watson</title>
-    
-    <!-- Favicon -->
-    <link rel="icon" type="image/x-icon" href="https://ashkanwatson.github.io/images/favicon.ico">
-    <link rel="apple-touch-icon" type="image/png" sizes="180x180" href="https://ashkanwatson.github.io/images/apple-touch-icon.png">
-    <link rel="icon" type="image/png" sizes="32x32" href="https://ashkanwatson.github.io/images/favicon-32x32.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="https://ashkanwatson.github.io/images/favicon-16x16.png">
-    <link rel="manifest" href="https://ashkanwatson.github.io/site.webmanifest">
-    <link rel="canonical" href="https://ashkanwatson.github.io/" />
-    <!-- Stylesheets -->
-    <link rel="stylesheet" href="css/main.css">
-    <meta name="theme-color" content="#191919">
-    
-    <style>
-        .error-page {
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
-            height: 100vh;
-            text-align: center;
-            padding: 0 20px;
-        }
-        
-        .error-emoji {
-            font-size: 2.5rem;
-            margin-bottom: 1rem;
-            color: var(--color-text);
-            font-weight: 300;
-            display: flex;
-            align-items: center;
-        }
-        
-        .left-arm, .right-arm, .face {
-            display: inline-block;
-        }
-        
-        .left-arm {
-            animation: shrug 6s ease-in-out infinite;
-        }
-        
-        .right-arm {
-            animation: shrug 6s ease-in-out infinite;
-        }
-        
-        @keyframes shrug {
-            0%, 75%, 100% {
-                transform: translateY(0);
-            }
-            83% {
-                transform: translateY(-10px);
-            }
-            91% {
-                transform: translateY(0);
-            }
-        }
-        
-        .error-title {
-            font-size: 1.5rem;
-            margin-bottom: 2rem;
-            color: var(--color-text-secondary);
-            font-weight: 400;
-        }
-        
-        .back-home {
-            display: inline-flex;
-            align-items: center;
-            gap: 8px;
-            background: none;
-            border: 1px solid var(--color-border);
-            color: var(--color-text);
-            padding: 10px 20px;
-            border-radius: 6px;
-            font-size: 1rem;
-            cursor: pointer;
-            text-decoration: none;
-            transition: background-color 0.2s ease;
-        }
-        
-        .back-home:hover {
-            background-color: var(--color-hover);
-        }
-        
-        .shortcut-hint {
-            display: flex;
-            align-items: center;
-            margin-top: 1.5rem;
-            color: var(--color-text-secondary);
-            font-size: 0.9rem;
-        }
-        
-        .key {
-            display: inline-block;
-            background-color: var(--color-hover);
-            border-radius: 4px;
-            padding: 2px 8px;
-            margin-left: 8px;
-            font-size: 0.8rem;
-        }
-    </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ashkan Watson has moved</title>
+<meta name="description" content="The website of Ashkan Watson has a new address: ashkanwatson.vercel.app">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#191919">
+<link rel="icon" href="/images/favicon-32x32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+<script>document.documentElement.classList.add('js')</script>
+<noscript><meta http-equiv="refresh" content="15; url=https://ashkanwatson.vercel.app/"></noscript>
+<link rel="stylesheet" href="/style.css">
+<script src="/redirect.js" defer></script>
 </head>
-
 <body>
-    <main class="error-page">
-        <div class="error-emoji">
-            <span class="left-arm">¯\_</span>
-            <span class="face">(ツ)</span>
-            <span class="right-arm">_/¯</span>
-        </div>
-        <h1 class="error-title">Page not found</h1>
-        <a href="/" class="back-home">
-            Back home →
-        </a>
-        <div class="shortcut-hint">
-            or press <span class="key">1</span>
-        </div>
-    </main>
-
-    <script>
-        // Add keyboard shortcut functionality
-        document.addEventListener('keydown', function(event) {
-            // If the user presses '1', navigate to home
-            if (event.key === '1') {
-                window.location.href = '/';
-            }
-        });
-        // Redirect from www to non-www (or vice versa)
-        if (window.location.hostname === "www.ashkanwatson.github.io") {
-            window.location.href = window.location.href.replace("www.", "");
-        }
-    </script>
+<main>
+  <div id="timer" class="timer needs-js" aria-hidden="true">
+    <svg viewBox="0 0 36 36"><circle cx="18" cy="18" r="16"/><circle id="ring" class="left" cx="18" cy="18" r="16" pathLength="100"/></svg>
+    <span id="seconds">15</span>
+  </div>
+  <h1>My website has moved</h1>
+  <p class="lead">You can now find me at ashkanwatson.vercel.app</p>
+  <p id="status" class="status" role="status">You will be taken there in 15 seconds.</p>
+  <div class="actions">
+    <a id="go" class="button main" href="https://ashkanwatson.vercel.app/">Go now</a>
+    <button id="stop" class="button needs-js" type="button">Stay here</button>
+  </div>
+  <p class="also">You can also visit</p>
+  <a class="card" href="https://dukbyte.com">
+    <span><strong>DuckByte</strong><small>Full-stack web, mobile and embedded development</small></span>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+  </a>
+</main>
 </body>
-
 </html>
